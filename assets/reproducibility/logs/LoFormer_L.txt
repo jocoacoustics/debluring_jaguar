@@ -1,0 +1,29 @@
+<unknown>:68: SyntaxWarning: invalid escape sequence '\D'
+<unknown>:113: SyntaxWarning: invalid escape sequence '\D'
+Traceback (most recent call last):
+  File "/content/jocotoco_deblur_cache/v002/worker.py", line 67, in <module>
+    model=network_from_yaml(job['config'],job.get('override'))
+  File "/content/jocotoco_deblur_cache/v002/worker.py", line 33, in network_from_yaml
+    return find_class(override or name)(**args)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/content/jocotoco_deblur_cache/v002/worker.py", line 29, in find_class
+    return getattr(importlib.import_module(module),name)
+                   ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "/usr/lib/python3.13/importlib/__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1404, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1369, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1340, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1027, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/content/jocotoco_deblur_cache/v002/LoFormer/basicsr/models/archs/LoFormer_arch.py", line 5, in <module>
+    from basicsr.models.archs.up_down import *
+  File "/content/jocotoco_deblur_cache/v002/LoFormer/basicsr/models/archs/up_down.py", line 6, in <module>
+    from basicsr.models.losses import MSELoss
+  File "/content/jocotoco_deblur_cache/v002/LoFormer/basicsr/models/losses/__init__.py", line 1, in <module>
+    from .losses import (L1Loss, L1LossPry, MSELoss, PSNRLoss, ApeV2Loss, CharbonnierLoss, FocusDistanceL1Loss, FocusDistanceSmoothL1Loss, ClassifyLoss, AdaptiveFreqLoss, AdaptiveLoss, FreqLoss, PANSRFreqLoss, PANSR_ShiftFreqLoss, MultiFreqLoss, MultiScaleFreqLoss, CharFreqLoss, StainLoss, ApeLoss)
+  File "/content/jocotoco_deblur_cache/v002/LoFormer/basicsr/models/losses/losses.py", line 6, in <module>
+    import kornia
+ModuleNotFoundError: No module named 'kornia'

@@ -1,0 +1,586 @@
+{
+  "version": "v0.0.2",
+  "original": "WhatsApp Image 2026-12-02 at 16.57.53.jpeg",
+  "sha256_original": "44abb12f31719a98a9d2ebbe42e872848fe7d9fea8813956354833b8a49ec2d6",
+  "dimensions": [
+    1600,
+    1200
+  ],
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "settings": {
+    "USAR_MODO_FUERTE": true,
+    "TTA_VARIANTES": 4,
+    "HALO": 64,
+    "protected_bottom_fraction": 0.08,
+    "roi_normalized": [
+      0.25,
+      0.32,
+      0.65,
+      0.58
+    ]
+  },
+  "models": {
+    "NAFNet": {
+      "status": "ok",
+      "sources": [
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/arch_util.py",
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/local_arch.py",
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/NAFNet_arch.py",
+        "https://huggingface.co/mikestealth/nafnet-models/resolve/9526c38b626f6e8ca0c02e4a282859ac84d240a2/NAFNet-GoPro-width64.pth"
+      ],
+      "weights_sha256": "329d3ab4077b8d6b7ff61de376e483714667960bf85be027bf4335cda701196f",
+      "recipe": "v0.0.1, FP32, halo64",
+      "seconds": 5.89,
+      "core": 384,
+      "peak_vram_MiB": 775.4
+    },
+    "NAFNet_TTA4": {
+      "status": "ok",
+      "sources": [
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/arch_util.py",
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/local_arch.py",
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/NAFNet_arch.py",
+        "https://huggingface.co/mikestealth/nafnet-models/resolve/9526c38b626f6e8ca0c02e4a282859ac84d240a2/NAFNet-GoPro-width64.pth"
+      ],
+      "weights_sha256": "329d3ab4077b8d6b7ff61de376e483714667960bf85be027bf4335cda701196f",
+      "recipe": "v0.0.1, four transforms",
+      "seconds": 17.66,
+      "core": 384,
+      "peak_vram_MiB": 775.4
+    },
+    "NAFNet_Cascade": {
+      "status": "ok",
+      "sources": [
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/arch_util.py",
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/local_arch.py",
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/NAFNet_arch.py",
+        "https://huggingface.co/mikestealth/nafnet-models/resolve/9526c38b626f6e8ca0c02e4a282859ac84d240a2/NAFNet-GoPro-width64.pth"
+      ],
+      "weights_sha256": "329d3ab4077b8d6b7ff61de376e483714667960bf85be027bf4335cda701196f",
+      "experimental": true,
+      "input": "NAFNet_TTA4",
+      "passes": 2,
+      "seconds": 4.46,
+      "core": 384,
+      "peak_vram_MiB": 775.4
+    },
+    "NAFNet_Cascade3": {
+      "status": "ok",
+      "sources": [
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/arch_util.py",
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/local_arch.py",
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/NAFNet_arch.py",
+        "https://huggingface.co/mikestealth/nafnet-models/resolve/9526c38b626f6e8ca0c02e4a282859ac84d240a2/NAFNet-GoPro-width64.pth"
+      ],
+      "weights_sha256": "329d3ab4077b8d6b7ff61de376e483714667960bf85be027bf4335cda701196f",
+      "experimental": true,
+      "input": "NAFNet_Cascade",
+      "passes": 3,
+      "seconds": 2.51,
+      "core": 1600,
+      "peak_vram_MiB": 4062.0
+    },
+    "NAFNet_Contexto": {
+      "status": "ok",
+      "sources": [
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/arch_util.py",
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/local_arch.py",
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/NAFNet_arch.py",
+        "https://huggingface.co/mikestealth/nafnet-models/resolve/9526c38b626f6e8ca0c02e4a282859ac84d240a2/NAFNet-GoPro-width64.pth"
+      ],
+      "weights_sha256": "329d3ab4077b8d6b7ff61de376e483714667960bf85be027bf4335cda701196f",
+      "recipe": "full frame or overlap",
+      "seconds": 2.56,
+      "core": 1600,
+      "peak_vram_MiB": 4062.0
+    },
+    "NAFNet_TTA8": {
+      "status": "ok",
+      "sources": [
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/arch_util.py",
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/local_arch.py",
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/NAFNet_arch.py",
+        "https://huggingface.co/mikestealth/nafnet-models/resolve/9526c38b626f6e8ca0c02e4a282859ac84d240a2/NAFNet-GoPro-width64.pth"
+      ],
+      "weights_sha256": "329d3ab4077b8d6b7ff61de376e483714667960bf85be027bf4335cda701196f",
+      "tta": 8,
+      "seconds": 21.46,
+      "core": 1600,
+      "peak_vram_MiB": 4062.0
+    },
+    "NAFNet_TTA8_Cascade": {
+      "status": "ok",
+      "sources": [
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/arch_util.py",
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/local_arch.py",
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/NAFNet_arch.py",
+        "https://huggingface.co/mikestealth/nafnet-models/resolve/9526c38b626f6e8ca0c02e4a282859ac84d240a2/NAFNet-GoPro-width64.pth"
+      ],
+      "weights_sha256": "329d3ab4077b8d6b7ff61de376e483714667960bf85be027bf4335cda701196f",
+      "experimental": true,
+      "input": "NAFNet_TTA8",
+      "seconds": 2.77,
+      "core": 1600,
+      "peak_vram_MiB": 4062.0
+    },
+    "NAFNet_Multiescala": {
+      "status": "ok",
+      "sources": [
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/arch_util.py",
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/local_arch.py",
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/NAFNet_arch.py",
+        "https://huggingface.co/mikestealth/nafnet-models/resolve/9526c38b626f6e8ca0c02e4a282859ac84d240a2/NAFNet-GoPro-width64.pth"
+      ],
+      "weights_sha256": "329d3ab4077b8d6b7ff61de376e483714667960bf85be027bf4335cda701196f",
+      "scales": [
+        0.75,
+        1,
+        1.25
+      ],
+      "experimental": true,
+      "seconds": 9.13,
+      "core": null,
+      "peak_vram_MiB": 6181.4
+    },
+    "NAFNet_Contexto_Cascade": {
+      "status": "ok",
+      "sources": [
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/arch_util.py",
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/local_arch.py",
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/NAFNet_arch.py",
+        "https://huggingface.co/mikestealth/nafnet-models/resolve/9526c38b626f6e8ca0c02e4a282859ac84d240a2/NAFNet-GoPro-width64.pth"
+      ],
+      "weights_sha256": "329d3ab4077b8d6b7ff61de376e483714667960bf85be027bf4335cda701196f",
+      "experimental": true,
+      "input": "NAFNet_Contexto",
+      "seconds": 2.69,
+      "core": 1600,
+      "peak_vram_MiB": 4062.0
+    },
+    "NAFNet_Region": {
+      "status": "ok",
+      "sources": [
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/arch_util.py",
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/local_arch.py",
+        "https://raw.githubusercontent.com/megvii-research/NAFNet/main/basicsr/models/archs/NAFNet_arch.py",
+        "https://huggingface.co/mikestealth/nafnet-models/resolve/9526c38b626f6e8ca0c02e4a282859ac84d240a2/NAFNet-GoPro-width64.pth"
+      ],
+      "weights_sha256": "329d3ab4077b8d6b7ff61de376e483714667960bf85be027bf4335cda701196f",
+      "experimental": true,
+      "roi": [
+        0.25,
+        0.32,
+        0.65,
+        0.58
+      ],
+      "seconds": 0.28,
+      "core": null,
+      "peak_vram_MiB": 659.1
+    },
+    "FFTformer": {
+      "status": "ok",
+      "sources": [
+        "https://raw.githubusercontent.com/kkkls/FFTformer/main/basicsr/models/archs/fftformer_arch.py",
+        "https://github.com/kkkls/FFTformer/releases/download/pretrain_model/fftformer_GoPro.pth"
+      ],
+      "weights_sha256": "336717b7c4e97b66af112cc7878106cb185b698bd872c2a8247911507540b2a3",
+      "recipe": "v0.0.1, FP32, halo64",
+      "seconds": 25.64,
+      "core": 384,
+      "peak_vram_MiB": 3215.7
+    },
+    "Restormer": {
+      "status": "ok",
+      "sources": [
+        "https://raw.githubusercontent.com/swz30/Restormer/main/basicsr/models/archs/restormer_arch.py",
+        "https://github.com/swz30/Restormer/releases/download/v1.0/motion_deblurring.pth"
+      ],
+      "weights_sha256": "194e38fb5b607c9dc5a5b3e08e65b2e79ee2bf0ef5048e0612f6b2ff2f79da31",
+      "recipe": "v0.0.1, FP32, halo64",
+      "seconds": 13.27,
+      "core": 384,
+      "peak_vram_MiB": 2377.6
+    },
+    "Wiener": {
+      "status": "ok",
+      "experimental": true,
+      "length": 21,
+      "angle": 0,
+      "seconds": 0.81,
+      "core": null,
+      "peak_vram_MiB": 8.1
+    },
+    "WienerAuto": {
+      "status": "ok",
+      "tested_candidates": 75,
+      "length": 17,
+      "angle_deg": -6,
+      "balance": 0.02,
+      "preview_metrics": {
+        "tenengrad": 110571.6328,
+        "laplacian_var": 9560.7139,
+        "roi_contrast_std": 69.6895
+      },
+      "full_length_px": 43,
+      "experimental": true,
+      "seconds": 6.8
+    },
+    "OMDNet": {
+      "status": "ok",
+      "seconds": 4.77,
+      "core": 1600,
+      "peak_vram_MiB": 7855.8,
+      "strict_checkpoint": true,
+      "precision": "FP32",
+      "total_seconds": 28.2,
+      "repo": "https://github.com/yudingchuan/OMDNet",
+      "commit": "4d0656b36b488c6acffe7fd0057bffa811d9d199",
+      "weights_sha256": "69d48c200212dab4d3e225b15b5d9a7bf7dcf7755dd2804ced4375f9605afbb3",
+      "checkpoint": "model_ckpt_epoch_219.ckpt",
+      "config": null
+    },
+    "MLWNet_RealBlurJ": {
+      "status": "ok",
+      "seconds": 5.54,
+      "core": 1600,
+      "peak_vram_MiB": 5437.4,
+      "strict_checkpoint": true,
+      "precision": "FP32",
+      "total_seconds": 31.11,
+      "repo": "https://github.com/thqiu0419/MLWNet",
+      "commit": "523d164b21b88004962a770c11da9b59da996638",
+      "weights_sha256": "113ba87dab255b2ffdf9b8e5026d2d1b1c83d0a756f18c4d3db73ab52b34156c",
+      "checkpoint": "model.pth",
+      "config": null
+    },
+    "MLWNet_GoPro": {
+      "status": "ok",
+      "seconds": 5.58,
+      "core": 1600,
+      "peak_vram_MiB": 5437.4,
+      "strict_checkpoint": true,
+      "precision": "FP32",
+      "total_seconds": 23.78,
+      "repo": "https://github.com/thqiu0419/MLWNet",
+      "commit": "523d164b21b88004962a770c11da9b59da996638",
+      "weights_sha256": "de368cc6484aceb8c304e313176bc56330f0a3413d500ab0cf62b81b829dea08",
+      "checkpoint": "model.pth",
+      "config": null
+    },
+    "MLWNet_RealBlurR": {
+      "status": "ok",
+      "seconds": 5.66,
+      "core": 1600,
+      "peak_vram_MiB": 5437.4,
+      "strict_checkpoint": true,
+      "precision": "FP32",
+      "total_seconds": 25.43,
+      "repo": "https://github.com/thqiu0419/MLWNet",
+      "commit": "523d164b21b88004962a770c11da9b59da996638",
+      "weights_sha256": "99673f8b1827940ca12c1a18eca1f68b97c8373281b4dbba8e99bb4400cf1e36",
+      "checkpoint": "model.pth",
+      "config": null
+    },
+    "EVSSM_GoPro": {
+      "status": "blocked",
+      "error": "CUDA Mamba no disponible: Command '['/usr/bin/python3', '-m', 'pip', 'install', '-q', '--no-build-isolation', '--no-deps', 'mamba-ssm', 'causal-conv1d']' timed out after 300 seconds"
+    },
+    "EVSSM_RealBlur": {
+      "status": "blocked",
+      "error": "CUDA Mamba no disponible: Command '['/usr/bin/python3', '-m', 'pip', 'install', '-q', '--no-build-isolation', '--no-deps', 'mamba-ssm', 'causal-conv1d']' timed out after 300 seconds"
+    },
+    "FFTformer_RealBlur": {
+      "status": "error",
+      "error": "Checkpoint no identificado de forma única: [('1ujZzfTHwaikEgp3lrSFWAtdj-7Hcl2xl', 'net_g_Realblur_J.pth'), ('1ZojdtmBIlgyayNCEJr3WG8-mIG684N1o', 'net_g_Realblur_R.pth')]; patrón (^|/)[^/]*realblur[^/]*\\.pth$"
+    },
+    "Concertormer": {
+      "status": "ok",
+      "seconds": 454.4,
+      "core": 768,
+      "peak_vram_MiB": 14110.0,
+      "strict_checkpoint": true,
+      "precision": "FP32",
+      "total_seconds": 671.61,
+      "repo": "https://github.com/setsunil/Concertormer",
+      "commit": "94269c556277805051644343e3a2cc76c4cd7aaf",
+      "weights_sha256": "e6a55a1f9ae53c818d2bef9280d9b428973d8776df008b151df226ae94137b3b",
+      "checkpoint": "Concertormer.pth",
+      "config": "options/test/GoPro/Concertormer.yml"
+    },
+    "UFPNet_RealBlurJ": {
+      "status": "ok",
+      "seconds": 56.42,
+      "core": 768,
+      "peak_vram_MiB": 13751.9,
+      "strict_checkpoint": true,
+      "precision": "FP32",
+      "total_seconds": 133.73,
+      "repo": "https://github.com/Fangzhenxuan/UFPDeblur",
+      "commit": "b43d867b31bc79be08364d90bd7e43454603fa89",
+      "weights_sha256": "cac348d2c6afd55b01b51ad80b147d4a86f2d95135a680388f622c0bd983b1fa",
+      "checkpoint": "net_g_latest.pth",
+      "config": "options/test/RealBlur-J/UFPNet-RealBlurJ.yml"
+    },
+    "LoFormer_L": {
+      "status": "error",
+      "error": "n find_class(override or name)(**args)\n           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"/content/jocotoco_deblur_cache/v002/worker.py\", line 29, in find_class\n    return getattr(importlib.import_module(module),name)\n                   ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^\n  File \"/usr/lib/python3.13/importlib/__init__.py\", line 88, in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen importlib._bootstrap>\", line 1404, in _gcd_import\n  File \"<frozen importlib._bootstrap>\", line 1369, in _find_and_load\n  File \"<frozen importlib._bootstrap>\", line 1340, in _find_and_load_unlocked\n  File \"<frozen importlib._bootstrap>\", line 935, in _load_unlocked\n  File \"<frozen importlib._bootstrap_external>\", line 1027, in exec_module\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"/content/jocotoco_deblur_cache/v002/LoFormer/basicsr/models/archs/LoFormer_arch.py\", line 5, in <module>\n    from basicsr.models.archs.up_down import *\n  File \"/content/jocotoco_deblur_cache/v002/LoFormer/basicsr/models/archs/up_down.py\", line 6, in <module>\n    from basicsr.models.losses import MSELoss\n  File \"/content/jocotoco_deblur_cache/v002/LoFormer/basicsr/models/losses/__init__.py\", line 1, in <module>\n    from .losses import (L1Loss, L1LossPry, MSELoss, PSNRLoss, ApeV2Loss, CharbonnierLoss, FocusDistanceL1Loss, FocusDistanceSmoothL1Loss, ClassifyLoss, AdaptiveFreqLoss, AdaptiveLoss, FreqLoss, PANSRFreqLoss, PANSR_ShiftFreqLoss, MultiFreqLoss, MultiScaleFreqLoss, CharFreqLoss, StainLoss, ApeLoss)\n  File \"/content/jocotoco_deblur_cache/v002/LoFormer/basicsr/models/losses/losses.py\", line 6, in <module>\n    import kornia\nModuleNotFoundError: No module named 'kornia'\n"
+    },
+    "AdaRevD_L": {
+      "status": "error",
+      "error": "Checkpoint no identificado de forma única: []; patrón (?:AdaRevID|AdaRevD|RevD)[-_]?L/net_g_GoPro\\.pth$"
+    },
+    "Stripformer_RealBlurJ": {
+      "status": "error",
+      "error": "decoder.de_block_4.PEG.PEG.weight\", \"decoder.de_block_4.PEG.PEG.bias\", \"decoder.de_block_5.attention_norm.weight\", \"decoder.de_block_5.attention_norm.bias\", \"decoder.de_block_5.conv_input.weight\", \"decoder.de_block_5.conv_input.bias\", \"decoder.de_block_5.qkv_local_h.weight\", \"decoder.de_block_5.qkv_local_h.bias\", \"decoder.de_block_5.qkv_local_v.weight\", \"decoder.de_block_5.qkv_local_v.bias\", \"decoder.de_block_5.fuse_out.weight\", \"decoder.de_block_5.fuse_out.bias\", \"decoder.de_block_5.ffn_norm.weight\", \"decoder.de_block_5.ffn_norm.bias\", \"decoder.de_block_5.ffn.fc1.weight\", \"decoder.de_block_5.ffn.fc1.bias\", \"decoder.de_block_5.ffn.fc2.weight\", \"decoder.de_block_5.ffn.fc2.bias\", \"decoder.de_block_5.PEG.PEG.weight\", \"decoder.de_block_5.PEG.PEG.bias\", \"decoder.de_block_6.attention_norm.weight\", \"decoder.de_block_6.attention_norm.bias\", \"decoder.de_block_6.conv_input.weight\", \"decoder.de_block_6.conv_input.bias\", \"decoder.de_block_6.conv_h.weight\", \"decoder.de_block_6.conv_h.bias\", \"decoder.de_block_6.conv_v.weight\", \"decoder.de_block_6.conv_v.bias\", \"decoder.de_block_6.ffn_norm.weight\", \"decoder.de_block_6.ffn_norm.bias\", \"decoder.de_block_6.ffn.fc1.weight\", \"decoder.de_block_6.ffn.fc1.bias\", \"decoder.de_block_6.ffn.fc2.weight\", \"decoder.de_block_6.ffn.fc2.bias\", \"decoder.de_block_6.fuse_out.weight\", \"decoder.de_block_6.fuse_out.bias\", \"decoder.de_block_6.PEG.PEG.weight\", \"decoder.de_block_6.PEG.PEG.bias\", \"decoder.de_layer2_1.0.weight\", \"decoder.de_layer2_1.0.bias\", \"decoder.de_layer1_3.0.weight\", \"decoder.de_layer1_3.0.bias\", \"decoder.de_layer1_3.2.weight\", \"decoder.de_layer1_3.2.bias\", \"decoder.de_layer1_2.0.weight\", \"decoder.de_layer1_2.0.bias\", \"decoder.de_layer1_2.2.weight\", \"decoder.de_layer1_2.2.bias\", \"decoder.de_layer1_1.0.weight\", \"decoder.de_layer1_1.0.bias\". \n"
+    },
+    "DeepRFTv2": {
+      "status": "pending",
+      "error": "Checkpoint oficial localizado solo en Baidu; no automatizado."
+    },
+    "MRLPFNet": {
+      "status": "pending",
+      "error": "No se identificó una ruta verificable de código y checkpoint."
+    },
+    "CogSENet+": {
+      "status": "pending",
+      "error": "Checkpoint no verificado."
+    },
+    "CogSENet": {
+      "status": "pending",
+      "error": "Checkpoint no verificado."
+    },
+    "EGDeblurring": {
+      "status": "pending",
+      "error": "Checkpoint no verificado."
+    },
+    "UPADNet": {
+      "status": "pending",
+      "error": "Inferencia no verificada."
+    },
+    "Fusion_Mediana": {
+      "status": "ok",
+      "inputs": [
+        "NAFNet",
+        "NAFNet_Cascade",
+        "OMDNet",
+        "MLWNet_RealBlurJ",
+        "UFPNet_RealBlurJ"
+      ],
+      "experimental": true,
+      "seconds": 0.37,
+      "core": null,
+      "peak_vram_MiB": 8.1
+    }
+  },
+  "metrics": {
+    "Original": {
+      "tenengrad": 16889.0469,
+      "laplacian_var": 633.4852,
+      "roi_contrast_std": 50.4081
+    },
+    "NAFNet": {
+      "tenengrad": 19681.9043,
+      "laplacian_var": 848.5349,
+      "roi_contrast_std": 51.7476
+    },
+    "NAFNet_TTA4": {
+      "tenengrad": 19578.8691,
+      "laplacian_var": 851.4983,
+      "roi_contrast_std": 51.6449
+    },
+    "NAFNet_Cascade": {
+      "tenengrad": 21427.3223,
+      "laplacian_var": 1036.4249,
+      "roi_contrast_std": 52.2164
+    },
+    "NAFNet_Cascade3": {
+      "tenengrad": 23123.0723,
+      "laplacian_var": 1216.9142,
+      "roi_contrast_std": 52.6683
+    },
+    "NAFNet_Contexto": {
+      "tenengrad": 19499.6172,
+      "laplacian_var": 841.1859,
+      "roi_contrast_std": 51.6905
+    },
+    "NAFNet_TTA8": {
+      "tenengrad": 19483.3438,
+      "laplacian_var": 850.7174,
+      "roi_contrast_std": 51.5311
+    },
+    "NAFNet_TTA8_Cascade": {
+      "tenengrad": 21386.6387,
+      "laplacian_var": 1042.7992,
+      "roi_contrast_std": 52.1467
+    },
+    "NAFNet_Multiescala": {
+      "tenengrad": 18381.252,
+      "laplacian_var": 640.4535,
+      "roi_contrast_std": 51.3448
+    },
+    "NAFNet_Contexto_Cascade": {
+      "tenengrad": 21352.4219,
+      "laplacian_var": 1028.4126,
+      "roi_contrast_std": 52.2408
+    },
+    "NAFNet_Region": {
+      "tenengrad": 16925.8125,
+      "laplacian_var": 634.4316,
+      "roi_contrast_std": 50.4862
+    },
+    "FFTformer": {
+      "tenengrad": 18616.0176,
+      "laplacian_var": 818.0721,
+      "roi_contrast_std": 50.9288
+    },
+    "Restormer": {
+      "tenengrad": 18640.6582,
+      "laplacian_var": 803.7563,
+      "roi_contrast_std": 50.8397
+    },
+    "Wiener": {
+      "tenengrad": 43678.332,
+      "laplacian_var": 1565.1697,
+      "roi_contrast_std": 60.3164
+    },
+    "WienerAuto": {
+      "tenengrad": 57299.6172,
+      "laplacian_var": 1818.649,
+      "roi_contrast_std": 71.1465
+    },
+    "OMDNet": {
+      "tenengrad": 17377.623,
+      "laplacian_var": 629.438,
+      "roi_contrast_std": 51.995
+    },
+    "MLWNet_RealBlurJ": {
+      "tenengrad": 21736.5352,
+      "laplacian_var": 988.2311,
+      "roi_contrast_std": 51.0185
+    },
+    "MLWNet_GoPro": {
+      "tenengrad": 19660.2773,
+      "laplacian_var": 856.9727,
+      "roi_contrast_std": 51.8598
+    },
+    "MLWNet_RealBlurR": {
+      "tenengrad": 18138.3887,
+      "laplacian_var": 600.6019,
+      "roi_contrast_std": 49.2634
+    },
+    "Concertormer": {
+      "tenengrad": 19175.9512,
+      "laplacian_var": 801.4664,
+      "roi_contrast_std": 51.2359
+    },
+    "UFPNet_RealBlurJ": {
+      "tenengrad": 18932.0957,
+      "laplacian_var": 650.5167,
+      "roi_contrast_std": 50.5968
+    },
+    "Fusion_Mediana": {
+      "tenengrad": 18834.3477,
+      "laplacian_var": 769.3801,
+      "roi_contrast_std": 51.2162
+    }
+  },
+  "warning": "Nitidez no equivale a fidelidad. ROI central aproximada, no máscara automática de jaguar. No se elige ganador automático.",
+  "gpu": "Tesla T4",
+  "roi_metrics": {
+    "Original": {
+      "tenengrad_roi": 2802.273193359375,
+      "laplacian_roi": 90.74501037597656
+    },
+    "NAFNet": {
+      "tenengrad_roi": 4102.619140625,
+      "laplacian_roi": 126.68343353271484
+    },
+    "NAFNet_TTA4": {
+      "tenengrad_roi": 3809.548828125,
+      "laplacian_roi": 120.89129638671875
+    },
+    "NAFNet_Cascade": {
+      "tenengrad_roi": 4403.91650390625,
+      "laplacian_roi": 154.4432373046875
+    },
+    "NAFNet_Cascade3": {
+      "tenengrad_roi": 4930.6142578125,
+      "laplacian_roi": 198.51173400878906
+    },
+    "NAFNet_Contexto": {
+      "tenengrad_roi": 3881.693603515625,
+      "laplacian_roi": 123.34090423583984
+    },
+    "NAFNet_TTA8": {
+      "tenengrad_roi": 3593.937744140625,
+      "laplacian_roi": 124.16172790527344
+    },
+    "NAFNet_TTA8_Cascade": {
+      "tenengrad_roi": 4115.44677734375,
+      "laplacian_roi": 159.56753540039062
+    },
+    "NAFNet_Multiescala": {
+      "tenengrad_roi": 3517.39990234375,
+      "laplacian_roi": 90.22753143310547
+    },
+    "NAFNet_Contexto_Cascade": {
+      "tenengrad_roi": 4425.02880859375,
+      "laplacian_roi": 155.1611328125
+    },
+    "NAFNet_Region": {
+      "tenengrad_roi": 2975.289794921875,
+      "laplacian_roi": 95.19893646240234
+    },
+    "FFTformer": {
+      "tenengrad_roi": 3218.178955078125,
+      "laplacian_roi": 125.53832244873047
+    },
+    "Restormer": {
+      "tenengrad_roi": 3183.353759765625,
+      "laplacian_roi": 119.75662994384766
+    },
+    "Wiener": {
+      "tenengrad_roi": 6085.44677734375,
+      "laplacian_roi": 221.23519897460938
+    },
+    "WienerAuto": {
+      "tenengrad_roi": 10479.7099609375,
+      "laplacian_roi": 288.6565856933594
+    },
+    "OMDNet": {
+      "tenengrad_roi": 4001.40673828125,
+      "laplacian_roi": 81.00146484375
+    },
+    "MLWNet_RealBlurJ": {
+      "tenengrad_roi": 3843.3681640625,
+      "laplacian_roi": 121.44522857666016
+    },
+    "MLWNet_GoPro": {
+      "tenengrad_roi": 4692.3212890625,
+      "laplacian_roi": 135.6966552734375
+    },
+    "MLWNet_RealBlurR": {
+      "tenengrad_roi": 4226.3076171875,
+      "laplacian_roi": 119.5665283203125
+    },
+    "Concertormer": {
+      "tenengrad_roi": 3114.07373046875,
+      "laplacian_roi": 90.67945861816406
+    },
+    "UFPNet_RealBlurJ": {
+      "tenengrad_roi": 3037.79296875,
+      "laplacian_roi": 79.46772003173828
+    },
+    "Fusion_Mediana": {
+      "tenengrad_roi": 3516.490478515625,
+      "laplacian_roi": 103.66197204589844
+    }
+  },
+  "counts": {
+    "ok": 21,
+    "error": 4,
+    "blocked": 2,
+    "pending": 6
+  }
+}

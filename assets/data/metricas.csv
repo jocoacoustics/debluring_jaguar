@@ -1,0 +1,59 @@
+modelo,estado,segundos,tenengrad_roi,laplacian_roi,incremento_tenengrad_pct,error
+Original,original,,2802.273193359375,90.74501037597656,0.0,
+NAFNet,ok,5.89,4102.619140625,126.68343353271484,46.40325398491094,
+NAFNet_TTA4,ok,17.66,3809.548828125,120.89129638671875,35.94494773573804,
+NAFNet_Cascade,ok,4.46,4403.91650390625,154.4432373046875,57.155145127974464,
+NAFNet_Cascade3,ok,2.51,4930.6142578125,198.51173400878906,75.95052008122242,
+NAFNet_Contexto,ok,2.56,3881.693603515625,123.34090423583984,38.51945672942176,
+NAFNet_TTA8,ok,21.46,3593.937744140625,124.16172790527344,28.250798410992893,
+NAFNet_TTA8_Cascade,ok,2.77,4115.44677734375,159.56753540039062,46.86101223450445,
+NAFNet_Multiescala,ok,9.13,3517.39990234375,90.22753143310547,25.519521461327564,
+NAFNet_Contexto_Cascade,ok,2.69,4425.02880859375,155.1611328125,57.90854435891062,
+NAFNet_Region,ok,0.28,2975.289794921875,95.19893646240234,6.174151826899044,
+FFTformer,ok,25.64,3218.178955078125,125.53832244873047,14.841727876651479,
+Restormer,ok,13.27,3183.353759765625,119.75662994384766,13.598979832134406,
+Wiener,ok,0.81,6085.44677734375,221.23519897460938,117.16108164488044,
+WienerAuto,ok,6.8,10479.7099609375,288.6565856933594,273.97174500229175,
+OMDNet,ok,4.77,4001.40673828125,81.00146484375,42.79145758391778,
+MLWNet_RealBlurJ,ok,5.54,3843.3681640625,121.44522857666016,37.15180137219443,
+MLWNet_GoPro,ok,5.58,4692.3212890625,135.6966552734375,67.44696056694346,
+MLWNet_RealBlurR,ok,5.66,4226.3076171875,119.5665283203125,50.8171161613614,
+EVSSM_GoPro,blocked,,,,,"CUDA Mamba no disponible: Command '['/usr/bin/python3', '-m', 'pip', 'install', '-q', '--no-build-isolation', '--no-deps', 'mamba-ssm', 'causal-conv1d']' timed out after 300 seconds"
+EVSSM_RealBlur,blocked,,,,,"CUDA Mamba no disponible: Command '['/usr/bin/python3', '-m', 'pip', 'install', '-q', '--no-build-isolation', '--no-deps', 'mamba-ssm', 'causal-conv1d']' timed out after 300 seconds"
+FFTformer_RealBlur,error,,,,,"Checkpoint no identificado de forma única: [('1ujZzfTHwaikEgp3lrSFWAtdj-7Hcl2xl', 'net_g_Realblur_J.pth'), ('1ZojdtmBIlgyayNCEJr3WG8-mIG684N1o', 'net_g_Realblur_R.pth')]; patrón (^|/)[^/]*realblur[^/]*\.pth$"
+Concertormer,ok,454.4,3114.07373046875,90.67945861816406,11.126700203543937,
+UFPNet_RealBlurJ,ok,56.42,3037.79296875,79.46772003173828,8.404597237298027,
+LoFormer_L,error,,,,,"n find_class(override or name)(**args)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File ""/content/jocotoco_deblur_cache/v002/worker.py"", line 29, in find_class
+    return getattr(importlib.import_module(module),name)
+                   ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File ""/usr/lib/python3.13/importlib/__init__.py"", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""<frozen importlib._bootstrap>"", line 1404, in _gcd_import
+  File ""<frozen importlib._bootstrap>"", line 1369, in _find_and_load
+  File ""<frozen importlib._bootstrap>"", line 1340, in _find_and_load_unlocked
+  File ""<frozen importlib._bootstrap>"", line 935, in _load_unlocked
+  File ""<frozen importlib._bootstrap_external>"", line 1027, in exec_module
+  File ""<frozen importlib._bootstrap>"", line 488, in _call_with_frames_removed
+  File ""/content/jocotoco_deblur_cache/v002/LoFormer/basicsr/models/archs/LoFormer_arch.py"", line 5, in <module>
+    from basicsr.models.archs.up_down import *
+  File ""/content/jocotoco_deblur_cache/v002/LoFormer/basicsr/models/archs/up_down.py"", line 6, in <module>
+    from basicsr.models.losses import MSELoss
+  File ""/content/jocotoco_deblur_cache/v002/LoFormer/basicsr/models/losses/__init__.py"", line 1, in <module>
+    from .losses import (L1Loss, L1LossPry, MSELoss, PSNRLoss, ApeV2Loss, CharbonnierLoss, FocusDistanceL1Loss, FocusDistanceSmoothL1Loss, ClassifyLoss, AdaptiveFreqLoss, AdaptiveLoss, FreqLoss, PANSRFreqLoss, PANSR_ShiftFreqLoss, MultiFreqLoss, MultiScaleFreqLoss, CharFreqLoss, StainLoss, ApeLoss)
+  File ""/content/jocotoco_deblur_cache/v002/LoFormer/basicsr/models/losses/losses.py"", line 6, in <module>
+    import kornia
+ModuleNotFoundError: No module named 'kornia'
+"
+AdaRevD_L,error,,,,,Checkpoint no identificado de forma única: []; patrón (?:AdaRevID|AdaRevD|RevD)[-_]?L/net_g_GoPro\.pth$
+Stripformer_RealBlurJ,error,,,,,"decoder.de_block_4.PEG.PEG.weight"", ""decoder.de_block_4.PEG.PEG.bias"", ""decoder.de_block_5.attention_norm.weight"", ""decoder.de_block_5.attention_norm.bias"", ""decoder.de_block_5.conv_input.weight"", ""decoder.de_block_5.conv_input.bias"", ""decoder.de_block_5.qkv_local_h.weight"", ""decoder.de_block_5.qkv_local_h.bias"", ""decoder.de_block_5.qkv_local_v.weight"", ""decoder.de_block_5.qkv_local_v.bias"", ""decoder.de_block_5.fuse_out.weight"", ""decoder.de_block_5.fuse_out.bias"", ""decoder.de_block_5.ffn_norm.weight"", ""decoder.de_block_5.ffn_norm.bias"", ""decoder.de_block_5.ffn.fc1.weight"", ""decoder.de_block_5.ffn.fc1.bias"", ""decoder.de_block_5.ffn.fc2.weight"", ""decoder.de_block_5.ffn.fc2.bias"", ""decoder.de_block_5.PEG.PEG.weight"", ""decoder.de_block_5.PEG.PEG.bias"", ""decoder.de_block_6.attention_norm.weight"", ""decoder.de_block_6.attention_norm.bias"", ""decoder.de_block_6.conv_input.weight"", ""decoder.de_block_6.conv_input.bias"", ""decoder.de_block_6.conv_h.weight"", ""decoder.de_block_6.conv_h.bias"", ""decoder.de_block_6.conv_v.weight"", ""decoder.de_block_6.conv_v.bias"", ""decoder.de_block_6.ffn_norm.weight"", ""decoder.de_block_6.ffn_norm.bias"", ""decoder.de_block_6.ffn.fc1.weight"", ""decoder.de_block_6.ffn.fc1.bias"", ""decoder.de_block_6.ffn.fc2.weight"", ""decoder.de_block_6.ffn.fc2.bias"", ""decoder.de_block_6.fuse_out.weight"", ""decoder.de_block_6.fuse_out.bias"", ""decoder.de_block_6.PEG.PEG.weight"", ""decoder.de_block_6.PEG.PEG.bias"", ""decoder.de_layer2_1.0.weight"", ""decoder.de_layer2_1.0.bias"", ""decoder.de_layer1_3.0.weight"", ""decoder.de_layer1_3.0.bias"", ""decoder.de_layer1_3.2.weight"", ""decoder.de_layer1_3.2.bias"", ""decoder.de_layer1_2.0.weight"", ""decoder.de_layer1_2.0.bias"", ""decoder.de_layer1_2.2.weight"", ""decoder.de_layer1_2.2.bias"", ""decoder.de_layer1_1.0.weight"", ""decoder.de_layer1_1.0.bias"". 
+"
+DeepRFTv2,pending,,,,,Checkpoint oficial localizado solo en Baidu; no automatizado.
+MRLPFNet,pending,,,,,No se identificó una ruta verificable de código y checkpoint.
+CogSENet+,pending,,,,,Checkpoint no verificado.
+CogSENet,pending,,,,,Checkpoint no verificado.
+EGDeblurring,pending,,,,,Checkpoint no verificado.
+UPADNet,pending,,,,,Inferencia no verificada.
+Fusion_Mediana,ok,0.37,3516.490478515625,103.66197204589844,25.487068386078505,

@@ -1,0 +1,2 @@
+[W1203 03:41:26.811536173 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 924844032 bytes (free: 43843584, total: 15637086208).
+[W1203 03:41:26.902427042 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 924844032 bytes (free: 276627456, total: 15637086208).
